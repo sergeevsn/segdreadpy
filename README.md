@@ -1,8 +1,6 @@
 # segdreadpy
 
-Pure-Python SEG-D reader core based on parsing logic from [MpSource](https://github.com/) `libSegD`.
-
-The package is intentionally separated from Qt/C++ viewer code:
+Pure-Python SEG-D reader core.
 
 - input is `bytes`, `memoryview`, or `mmap`;
 - parsed metadata is exposed as dataclasses;
