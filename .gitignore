@@ -26,6 +26,10 @@ htmlcov/
 .tox/
 .nox/
 
+# Example outputs
+examples/output/*
+!examples/output/.gitkeep
+
 # Editors / OS
 .idea/
 .vscode/

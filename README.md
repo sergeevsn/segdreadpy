@@ -37,6 +37,29 @@ with SegDFile.open("record.segd") as segd:
         print(trace.channel_set_number, trace.trace_number, samples.shape)
 ```
 
+## Example (real SEG-D file)
+
+The repository includes a sample record `examples/data/100.segd` (24 traces, 6 channel sets).
+The script `examples/readsegd.py` prints general-header metadata and writes a per-trace normalized wiggle plot.
+
+From the repository root:
+
+```bash
+pip install -e ".[plot]"
+python examples/readsegd.py
+```
+
+Output:
+
+- metadata and trace list on stdout;
+- PNG plot at `examples/output/wiggle_100.png`.
+
+Optional arguments:
+
+```bash
+python examples/readsegd.py examples/data/100.segd -o examples/output/wiggle_100.png
+```
+
 ## Tests
 
 ```bash
