@@ -66,24 +66,3 @@ python examples/readsegd.py examples/data/100.segd -o examples/output/wiggle_100
 pytest -v
 ```
 
-## Publish to GitHub
-
-1. Create an empty repository on GitHub (for example `segdreadpy`, without README).
-2. Replace `YOUR_USER` in `pyproject.toml` (`[project.urls]`) with your GitHub username or organization.
-3. From this directory:
-
-```bash
-git remote add origin https://github.com/YOUR_USER/segdreadpy.git
-git branch -M main
-git push -u origin main
-```
-
-Or with GitHub CLI:
-
-```bash
-gh repo create segdreadpy --public --source=. --remote=origin --push
-```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
